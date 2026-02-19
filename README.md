@@ -25,6 +25,12 @@ Power BI
    - Top product identification per year  
 ✔ Built an interactive dark-themed dashboard in Power BI  
 
+# Dataset
+
+The repository includes the cleaned dataset used for analysis and dashboard development. 
+The raw dataset was transformed using Python for date standardization, feature engineering, and data validation.
+
+
 # Key Metrics
 
 Total Sales: 12.64M  
